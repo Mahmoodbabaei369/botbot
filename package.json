@@ -1,0 +1,29 @@
+{
+  "name": "telegram-bot-js-workspace",
+  "version": "1.0.0",
+  "description": "Starter workspace for a Telegram bot (JS) with polling and webhook support.",
+  "main": "src/bot.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/bot.js",
+    "dev": "nodemon --watch src --ext js --exec \"node src/bot.js\"",
+    "set:webhook": "node src/utils/setWebhook.js",
+    "unset:webhook": "node src/utils/unsetWebhook.js"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "telegraf",
+    "starter"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "telegraf": "^4.16.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
